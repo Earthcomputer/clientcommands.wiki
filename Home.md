@@ -10,8 +10,8 @@ Not much has been written yet, so feel free to add a new page or correct others.
 * [`/ccrackrng`](https://github.com/Earthcomputer/clientcommands/wiki/ccrackrng): cracks the player rng seed.
 * [`/cenchant`](https://github.com/Earthcomputer/clientcommands/wiki/cenchant): manipulates the enchants you get from an enchanting table.
 * [`/cfind`](https://github.com/Earthcomputer/clientcommands/wiki/cfind): finds entities.
-* [`/cfindblock`]: finds blocks.
-* [`/cfinditem`]: finds item in nearby chests.
+* [`/cfindblock`](https://github.com/Earthcomputer/clientcommands/wiki/cfindblock): finds blocks.
+* [`/cfinditem`](https://github.com/Earthcomputer/clientcommands/wiki/cfinditem): finds item in nearby chests.
 * [`/cfish`](https://github.com/Earthcomputer/clientcommands/wiki/cfish): manipulates the what you get from fishing.
 * [`/cgamma`](https://github.com/Earthcomputer/clientcommands/wiki/cgamma): sets your gamma.
 * [`/cgetdata`](https://github.com/Earthcomputer/clientcommands/wiki/cgetdata): let's you read the NBT-Data.
@@ -23,7 +23,7 @@ Not much has been written yet, so feel free to add a new page or correct others.
 * [`/crender`](https://github.com/Earthcomputer/clientcommands/wiki/crender): changes what entities are rendered.
 * [`/cscript`](https://github.com/Earthcomputer/clientcommands/wiki/cscript): enables you to run your own scripts.
 * [`/cshrug`](https://github.com/Earthcomputer/clientcommands/wiki/cshrug): writes `¯\_(ツ)_/¯` in chat.
-* [`/csignsearch`]: searches for sign with specified text.
+* [`/csignsearch`](https://github.com/Earthcomputer/clientcommands/wiki/csignsearch): searches for sign with specified text.
 * [`/ctask`](https://github.com/Earthcomputer/clientcommands/wiki/ctask): you ingame Task Manager for you scripts.
 * [`/ctemprule`](https://github.com/Earthcomputer/clientcommands/wiki/ctask): let's you activate specific features.
 * [`/cwiki`](https://github.com/Earthcomputer/clientcommands/wiki/cwiki): searches a term on the Minecraft Wiki.
