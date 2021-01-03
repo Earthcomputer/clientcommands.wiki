@@ -17,7 +17,7 @@ Even into a closed off area(If you have enough items).
 
 You can define the landing goal in two ways:
 
-```
+```sh
 /cchorus setGoal absolute
 /cchorus setGoal relative
 ```
@@ -30,7 +30,7 @@ A realative goal can not be more than 8 blocks away from you.
 
 To specify the landing goal area there are again two ways:
 
-```
+```sh
 /cchorus setGoal <absolute|relative> area <posFrom> <posTo>
 /cchorus setGoal <absolute|relative> block <posBlock> [--perfectly]
 ```
@@ -52,3 +52,5 @@ This does nothing else, than to create an area on top of the block.
 * If choosing a **relative** landing area, and using `~` to specifiy a coordinate, the current coordinate you are standing on is used.
 * The code can't tell, if for some reason a teleportation to the desired location fails.
     * If that happens you need to crack the player RNG using `/ccrackrng` again.
+* If entering a coordinates without decimals, Minecraft chooses the middle of the block.
+    * Just write for example `10.0` instead of `10`.
