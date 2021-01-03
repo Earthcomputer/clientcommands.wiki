@@ -7,6 +7,7 @@
 * Stacks of any item (for dropping)
 * Enchantment table with fifteen (15) bookcases
 * Lapis Lazuli
+* XP levels (plus dummy item XP level)
 
 ### Commands:
 Set enchantingPrediction true: `/ctemprule set enchantingPrediction true`
