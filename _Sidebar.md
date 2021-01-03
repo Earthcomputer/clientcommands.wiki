@@ -1,0 +1,8 @@
+* [**Freatures**](https://github.com/Earthcomputer/clientcommands/wiki/freatures)
+    * [Commands](https://github.com/Earthcomputer/clientcommands/wiki/freatures#commands)
+    * [Scripting](https://github.com/Earthcomputer/clientcommands/wiki/freatures#scripting)
+* [**Usage**](https://github.com/Earthcomputer/clientcommands/wiki/usage)
+    * [Installation](https://github.com/Earthcomputer/clientcommands/wiki/usage#installation)
+    * [Contributing](https://github.com/Earthcomputer/clientcommands/wiki/usage#contributing)
+* [**What is RNG**](https://github.com/Earthcomputer/clientcommands/wiki/rng)
+    * [RNG in Minecraft](https://github.com/Earthcomputer/clientcommands/wiki/rng#asdf)
