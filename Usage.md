@@ -39,3 +39,32 @@ This page is about how to install ClientCommands and contribute to ClientCommana
    so that your changes can be integrated into clientcommands
    - Note: for large contributions, create an issue before doing all that
      work, to ask whether your pull request is likely to be accepted
+
+## Contributing to the Wiki
+
+You are very welcome to add a new page or edit and correct others.
+
+When creating a new command page please follow the following fromatting:
+
+```markdown
+# `/commandname`
+Short command desc
+
+## Requirements
+What one needs to do to use the command
+
+## Usage
+How to use the command
+
+...
+```
+
+When writing a command please use the minecraft command formatting:
+* `normalText` Items you must type as shown. 
+* `<Text inside angle brackets>` Placeholder for which you must supply a value.
+* `[<Text inside square brackets with braces>]` Optional items.
+* `(Text inside braces)` Set of required items. You must choose one.
+* `Vertical bar |` Separator for mutually exclusive items. You must choose one.
+* `Ellipsis …` Items that can be repeated and used multiple times.
+
+You can just look a the chelp output, and add things.
