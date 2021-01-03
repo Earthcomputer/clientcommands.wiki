@@ -17,7 +17,7 @@ One can choose what ever enchantments he want's as long as they are possible to 
 ## Usage
 
 ```sh
-/cenchant [--simulate] <item> {with|without} <enchantment> <level> ...
+/cenchant [<--simulate>] <item> (with|without) <enchantment> <level> ...
 ```
 
 ## Example
