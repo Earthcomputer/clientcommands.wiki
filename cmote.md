@@ -5,7 +5,7 @@ Using this command, you can write text emotes in chat.
 ## Usage
 
 ```sh
-/cmote <emote_name(s)>
+/cmote <emote_name> ...
 ```
 
 ## All emotes
