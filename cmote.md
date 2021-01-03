@@ -2,13 +2,13 @@
 
 Using this command, you can write text emotes in chat.
 
-## Usage:
+## Usage
 
 ```sh
 /cmote <emote_name(s)>
 ```
 
-## All emotes:
+## All emotes
 
 * "cry" &rightarrow; `(╥_╥)`
     * "bawling" &rightarrow; `༼ ╥╥ ෴ ╥╥ ༽` 
