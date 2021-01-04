@@ -20,8 +20,8 @@ Using this command, you can write text emotes in chat.
     * "pissed" &rightarrow; `(ノಠ益ಠ)ノ彡┻━┻`
     * "lookin" &rightarrow; `(┛ಠ_ಠ)┛彡┻━┻`
 
-* "shrug" &rightarrow; `¯\\_(ツ)_/¯`
-    * "1" &rightarrow; `¯\\_(ツ)_/¯`
+* "shrug" &rightarrow; `¯\_(ツ)_/¯`
+    * "1" &rightarrow; `¯\_(ツ)_/¯`
     * "2"  &rightarrow;`ヽ(´--｀)┌`
 
 * "sus" &rightarrow; `（・―・）`
