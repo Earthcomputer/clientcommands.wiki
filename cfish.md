@@ -6,6 +6,7 @@
 * Fishing area (5x5x5 at least _I think?_)
 * Lilly Pad
 * Ping under 90ms?
+* Non-paper server
 
 ### Commands:
 Set fishingManipulation true: `/ctemprule set fishingManipulation true`
