@@ -13,6 +13,7 @@ One can choose what ever enchantments he want's as long as they are possible to 
 * XP levels (plus dummy item XP level)
 * The `tempRule` `enchantingPrediction` is set to `true`
 * A cracked player rng
+* Non-paper server
 
 ## Usage
 
