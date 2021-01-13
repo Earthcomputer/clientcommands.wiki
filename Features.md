@@ -30,3 +30,5 @@ This page is about everything ClientCommands has to offer.
 ## Scripting
 
 TODO
+
+for now see https://github.com/Earthcomputer/clientcommands/blob/fabric/docs/clientcommands.ts
