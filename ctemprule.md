@@ -1,6 +1,6 @@
 # `/ctemprule`
 
-Let's you change the active features of client commands in your current session.
+Lets you change the active features of client commands in your current session.
 
 ## Usage
 
