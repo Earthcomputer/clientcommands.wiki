@@ -23,7 +23,7 @@ This page is about everything ClientCommands has to offer.
 * [`/cscript`](https://github.com/Earthcomputer/clientcommands/wiki/cscript): enables you to run your own scripts.
 * [`/cshrug`](https://github.com/Earthcomputer/clientcommands/wiki/cshrug): writes `¯\_(ツ)_/¯` in chat.
 * [`/csignsearch`](https://github.com/Earthcomputer/clientcommands/wiki/csignsearch): searches for sign with specified text.
-* [`/ctask`](https://github.com/Earthcomputer/clientcommands/wiki/ctask): your ingame Task Manager for you scripts.
+* [`/ctask`](https://github.com/Earthcomputer/clientcommands/wiki/ctask): your in-game Task Manager for your scripts.
 * [`/ctemprule`](https://github.com/Earthcomputer/clientcommands/wiki/ctemprule): lets you activate specific features.
 * [`/cwiki`](https://github.com/Earthcomputer/clientcommands/wiki/cwiki): searches a term on the Minecraft Wiki.
 
