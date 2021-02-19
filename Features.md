@@ -19,7 +19,7 @@ This page is about everything ClientCommands has to offer.
 * [`/clook`](https://github.com/Earthcomputer/clientcommands/wiki/clook): sets your look direction.
 * [`/cmote`](https://github.com/Earthcomputer/clientcommands/wiki/cmote): writes an text emote in chat.
 * [`/cnote`](https://github.com/Earthcomputer/clientcommands/wiki/cnote): helps you take notes.
-* [`/crender`](https://github.com/Earthcomputer/clientcommands/wiki/crender): changes wi entities are rendered.
+* [`/crender`](https://github.com/Earthcomputer/clientcommands/wiki/crender): changes which entities are rendered.
 * [`/cscript`](https://github.com/Earthcomputer/clientcommands/wiki/cscript): enables you to run your own scripts.
 * [`/cshrug`](https://github.com/Earthcomputer/clientcommands/wiki/cshrug): writes `¯\_(ツ)_/¯` in chat.
 * [`/csignsearch`](https://github.com/Earthcomputer/clientcommands/wiki/csignsearch): searches for sign with specified text.
