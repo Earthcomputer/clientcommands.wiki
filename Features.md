@@ -2,6 +2,7 @@ This page is about everything ClientCommands has to offer.
 
 ## Commands
 
+* [`/cbook`](https://github.com/Earthcomputer/clientcommands/wiki/cbook):
 * [`/ccalc`](https://github.com/Earthcomputer/clientcommands/wiki/ccalc): a calculator. E.g. `/ccalc 1 + (2 * 3)` will give you `7`.
 * [`/ccalcstack`](https://github.com/Earthcomputer/clientcommands/wiki/ccalcstack): an item stack calculator.
 * [`/ccheatcrackrng`](https://github.com/Earthcomputer/clientcommands/wiki/ccheatcrackrng): cracks the player RNG seed in single player using the single player server.
@@ -12,10 +13,15 @@ This page is about everything ClientCommands has to offer.
 * [`/cfindblock`](https://github.com/Earthcomputer/clientcommands/wiki/cfindblock): finds blocks.
 * [`/cfinditem`](https://github.com/Earthcomputer/clientcommands/wiki/cfinditem): finds item in nearby chests and shulker boxes.
 * [`/cfish`](https://github.com/Earthcomputer/clientcommands/wiki/cfish): manipulates the what you get from fishing.
+* [`/cfov`](https://github.com/Earthcomputer/clientcommands/wiki/cfov):
 * [`/cgamma`](https://github.com/Earthcomputer/clientcommands/wiki/cgamma): sets your gamma.
 * [`/cgetdata`](https://github.com/Earthcomputer/clientcommands/wiki/cgetdata): lets you read the NBT data.
-* [`/cglow`](https://github.com/Earthcomputer/clientcommands/wiki/cglow): applies the spectral arrow effect to an entity client side.
+* [`/cghostblock`](https://github.com/Earthcomputer/clientcommands/wiki/cghostblock):
+* [`/cgive`](https://github.com/Earthcomputer/clientcommands/wiki/cgive):
+* [`/cglow`](https://github.com/Earthcomputer/clientcommands/wiki/cglow): applies the glowing effect status to an entity client side.
 * [`/chelp`](https://github.com/Earthcomputer/clientcommands/wiki/chelp): displays all commands (this list).
+* [`/chotbar`](https://github.com/Earthcomputer/clientcommands/wiki/chotbar):
+* [`/ckit`](https://github.com/Earthcomputer/clientcommands/wiki/ckit):
 * [`/clook`](https://github.com/Earthcomputer/clientcommands/wiki/clook): sets your look direction.
 * [`/cmote`](https://github.com/Earthcomputer/clientcommands/wiki/cmote): writes an text emote in chat.
 * [`/cnote`](https://github.com/Earthcomputer/clientcommands/wiki/cnote): helps you take notes.
