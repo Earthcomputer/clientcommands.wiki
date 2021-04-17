@@ -1,4 +1,4 @@
-This page is about everything ClientCommands has to offer.
+This page is about everything ClientCommands has to offer. Click on a command to view additional information about that command.
 
 ## Commands
 
