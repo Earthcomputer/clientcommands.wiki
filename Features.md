@@ -13,15 +13,15 @@ This page is about everything ClientCommands has to offer.
 * [`/cfindblock`](https://github.com/Earthcomputer/clientcommands/wiki/cfindblock): finds blocks.
 * [`/cfinditem`](https://github.com/Earthcomputer/clientcommands/wiki/cfinditem): finds item in nearby chests and shulker boxes.
 * [`/cfish`](https://github.com/Earthcomputer/clientcommands/wiki/cfish): manipulates the what you get from fishing.
-* [`/cfov`](https://github.com/Earthcomputer/clientcommands/wiki/cfov):
+* [`/cfov`](https://github.com/Earthcomputer/clientcommands/wiki/cfov): Sets your FOV to a chosen value.
 * [`/cgamma`](https://github.com/Earthcomputer/clientcommands/wiki/cgamma): sets your gamma.
 * [`/cgetdata`](https://github.com/Earthcomputer/clientcommands/wiki/cgetdata): lets you read the NBT data.
-* [`/cghostblock`](https://github.com/Earthcomputer/clientcommands/wiki/cghostblock):
-* [`/cgive`](https://github.com/Earthcomputer/clientcommands/wiki/cgive):
+* [`/cghostblock`](https://github.com/Earthcomputer/clientcommands/wiki/cghostblock): Creates a client side ghost block at the set position.
+* [`/cgive`](https://github.com/Earthcomputer/clientcommands/wiki/cgive): Gives yourself items if in creative mode.
 * [`/cglow`](https://github.com/Earthcomputer/clientcommands/wiki/cglow): applies the glowing effect status to an entity client side.
 * [`/chelp`](https://github.com/Earthcomputer/clientcommands/wiki/chelp): displays all commands (this list).
-* [`/chotbar`](https://github.com/Earthcomputer/clientcommands/wiki/chotbar):
-* [`/ckit`](https://github.com/Earthcomputer/clientcommands/wiki/ckit):
+* [`/chotbar`](https://github.com/Earthcomputer/clientcommands/wiki/chotbar): Saves or restores your hotbar.
+* [`/ckit`](https://github.com/Earthcomputer/clientcommands/wiki/ckit): Saves or restores inventory items.
 * [`/clook`](https://github.com/Earthcomputer/clientcommands/wiki/clook): sets your look direction.
 * [`/cmote`](https://github.com/Earthcomputer/clientcommands/wiki/cmote): writes an text emote in chat.
 * [`/cnote`](https://github.com/Earthcomputer/clientcommands/wiki/cnote): helps you take notes.
