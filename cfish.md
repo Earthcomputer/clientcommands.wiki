@@ -3,7 +3,7 @@
 ## Set up:
 ### General:
 * Fishing rod (doesn't need enchantments)
-* Fishing area 2 blocks horizontally in each direction from the bobber and 2 blocks vertically up or down. (5x5x2)
+* Fishing area 2 blocks horizontally in each direction from the bobber and 1 block vertically up or down. (5x5x2)
 * Lilly Pad
 * Ping under 90ms?
 * Non-paper server
