@@ -1,7 +1,6 @@
 # `/cgamma`
 
-Set your gamma (Brightness)
-100% Brightness is Gamma 1.0
+Lets you change your gamma (brightness)
 
 ## Usage
 
