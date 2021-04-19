@@ -1,22 +1,34 @@
-# How to:
+# `/cfish`
 
-## Set up:
-### General:
+`/cfish` lets you manipulate the loot you get from fishing.
+
+## Requirements
+
 * Fishing rod (doesn't need enchantments)
-* Fishing area 2 blocks horizontally in each direction from the bobber and 1 block vertically up or down. (5x5x2)
+* A big enough area with water (5x5x2 with the fishing bobber in the center)
+  * 2 blocks horizontally in each direction from the bobber and 1 block vertically up or down. 
 * Lilly Pad
-* Ping under 90ms?
-* Non-paper server
+  * For the fishing bobber to rest below
+* Ping under 90ms
+* The `tempRule` `fishingManipulation` is set to `true`
+* Server RNG-Manipulation works on (more information)[https://github.com/Earthcomputer/clientcommands/wiki/RNG#servers-and-rng].
 
-### Commands:
-Set fishingManipulation true: `/ctemprule set fishingManipulation true`
+## Usage
 
-## Steps:
-1. Add goal to `cfish`<br>
-`/cfish <add-goal> with wanted_enchantment_A <level> with wanted_enchantment_B <level> without unwanted_enchantment_A <level>`<br>
-For Example: `/cfish add-enchanted-goal minecraft:enchanted_book with minecraft:feather_falling 2 without minecraft:depth_strider *`<br>
+```sh
+/cfish add-enchanted-goal <item> (with|without) <enchantment> <level>
+/cfish add-goal <item>
+/cfish list-goals
+/cfish remove-goal <index>
+```
+
+## Example
+
+[**Proper tutorial video by Earthcomputer**](https://www.youtube.com/watch?v=-kJoNBWDBn0)
+
+_With all requirements_
+1. Add goal to `cfish`   
+   * For Example: `/cfish add-enchanted-goal minecraft:enchanted_book with minecraft:feather_falling 2 without minecraft:depth_strider *`<br>
 2. Place Lilly Pad in fishing area
 3. Cast rod making sure the bobber is fully submerged in the water (under lilly pad or block)
 4. `/cfish` will auto reel for you. To recast, use the afk argument for /cfish.
-
-[**Proper tutorial video by Earthcomputer**](https://www.youtube.com/watch?v=-kJoNBWDBn0)
