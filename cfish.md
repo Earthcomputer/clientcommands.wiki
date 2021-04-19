@@ -16,7 +16,7 @@
 ## Usage
 
 ```sh
-/cfish add-enchanted-goal <item> (with|without) <enchantment> <level>
+/cfish add-enchanted-goal <item> (with|without) <enchantment> <level> ...
 /cfish add-goal <item>
 /cfish list-goals
 /cfish remove-goal <index>
