@@ -11,7 +11,7 @@ Even into a closed off area(If you have enough items).
 * A chorus fruit.
 * (A lot of) items in your inventory.
 * A cracked player seed
-* A Server RNG-Manipulation works on ([more information](TODO)).
+* A Server RNG-Manipulation works on ([more information](https://github.com/Earthcomputer/clientcommands/wiki/RNG#servers-and-rng)).
 
 ## Usage
 
