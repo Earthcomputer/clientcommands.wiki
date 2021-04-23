@@ -11,7 +11,7 @@
   * For the fishing bobber to rest below
 * Ping under 90ms
 * The `tempRule` `fishingManipulation` is set to `true`
-* Server RNG-Manipulation works on (more information)[https://github.com/Earthcomputer/clientcommands/wiki/RNG#servers-and-rng].
+* Server RNG-Manipulation works on ([more information](https://github.com/Earthcomputer/clientcommands/wiki/RNG#servers-and-rng)).
 
 ## Usage
 
