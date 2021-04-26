@@ -13,7 +13,7 @@ One can choose what ever enchantments he want's as long as they are possible to 
 * XP levels (plus dummy item XP level)
 * The `tempRule` `enchantingPrediction` is set to `true`
 * A cracked player rng
-* Server RNG-Manipulation works on [more information](https://github.com/Earthcomputer/clientcommands/wiki/RNG#servers-and-rng).
+* Server RNG-Manipulation works on ([more information](https://github.com/Earthcomputer/clientcommands/wiki/RNG#servers-and-rng))
 
 ## Usage
 
