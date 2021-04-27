@@ -2,6 +2,9 @@
 
 Copies items from the player inventory to be loaded again at a later time. Similar to saved hotbars, but with the entire player inventory.
 
+## Requirements
+Loading a kit requires gamemode creative, the others can all be used in survival.
+
 ## Usage
 ```sh
 /ckit (create|delete|edit|preview) <name>
