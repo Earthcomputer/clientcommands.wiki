@@ -40,4 +40,4 @@ This page is about everything ClientCommands has to offer. Click on a command to
 
 TODO
 
-for now see https://github.com/Earthcomputer/clientcommands/blob/fabric/docs/clientcommands.ts
+for now see https://github.com/Earthcomputer/clientcommands-scripting/blob/master/docs/clientcommands.ts
