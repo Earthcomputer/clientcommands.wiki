@@ -6,11 +6,12 @@
 
 * Fishing rod (doesn't need enchantments)
 * A big enough area with water (5x5x2 with the fishing bobber in the center)
-  * 2 blocks horizontally in each direction from the bobber and 1 block vertically up or down. 
+  * 2 blocks horizontally in each direction from the bobber and 1 block vertically up or down
 * Lilly Pad
   * For the fishing bobber to rest below
 * Ping under 90ms
-* The `tempRule` `fishingManipulation` is set to `true`
+* The `tempRule` `fishingManipulation` is set to either `manual` or `afk`
+  * When set to `afk` the bobber is automatically thrown after being retracted
 * Server RNG-Manipulation works on ([more information](https://github.com/Earthcomputer/clientcommands/wiki/RNG#servers-and-rng)).
 
 ## Usage
