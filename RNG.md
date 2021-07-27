@@ -10,14 +10,14 @@ Mathew Boland has a nice series explaining this using minecraft seeds:
 
 ## Servers and RNG
 
-`TL;DR`: Entity RNG manipulation(the manipulation done in this mod) doesn't follow the default behavior on some servers and thus some features of this mod don't work on servers with the brands named in [Servers, that beak the default RNG behavior](#servers-that-beak-the-default-rng-behavior)
+`TL;DR`: Entity RNG manipulation(the manipulation done in this mod) doesn't follow the default behavior on some servers and thus some features of this mod don't work on servers with the brands named in [Servers, that beak the default RNG behavior](#servers-that-break-the-default-rng-behavior)
 
 There are many different server brands, which all have some modification to the minecraft code.
 Some try to be more optimized, and change with that some default behavior in minecraft, like RNG.
-As long as it doesn't say one of the servers listed in [Servers, that beak the default RNG behavior](#servers-that-beak-the-default-rng-behavior) everything to do with RNG manipulation in this mod(for ex. `/cenchant`) should work fine.
+As long as it doesn't say one of the servers listed in [Servers, that beak the default RNG behavior](#servers-that-break-the-default-rng-behavior) everything to do with RNG manipulation in this mod(for ex. `/cenchant`) should work fine.
 
 
-### Servers, that beak the default RNG behavior:
+### Servers, that break the default RNG behavior:
 
 * Paper
 
