@@ -25,6 +25,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/clook`](https://github.com/Earthcomputer/clientcommands/wiki/clook): sets your look direction.
 * [`/cmote`](https://github.com/Earthcomputer/clientcommands/wiki/cmote): writes an text emote in chat.
 * [`/cnote`](https://github.com/Earthcomputer/clientcommands/wiki/cnote): helps you take notes.
+* [`/cpermissionlevel`](https://github.com/Earthcomputer/clientcommands/wiki/cpermissionlevel): gets the player's current permission level.
 * [`/cplaysound`](https://github.com/Earthcomputer/clientcommands/wiki/cplaysound): plays arbitrary sound events to the client.
 * [`/crelog`](https://github.com/Earthcomputer/clientcommands/wiki/crelog): automatically relogs.
 * [`/crender`](https://github.com/Earthcomputer/clientcommands/wiki/crender): changes which entities are rendered.
@@ -34,6 +35,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/cstopsound`](https://github.com/Earthcomputer/clientcommands/wiki/cstopsound): stops arbitrary sound events to the client.
 * [`/ctask`](https://github.com/Earthcomputer/clientcommands/wiki/ctask): an in-game Task Manager for your scripts.
 * [`/ctemprule`](https://github.com/Earthcomputer/clientcommands/wiki/ctemprule): lets you activate specific features.
+* [`/ctime`](https://github.com/Earthcomputer/clientcommands/wiki/ctime): gets the world's current time.
 * [`/cwiki`](https://github.com/Earthcomputer/clientcommands/wiki/cwiki): searches a term on the Minecraft Wiki.
 
 ## Scripting
