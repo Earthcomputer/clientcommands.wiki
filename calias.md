@@ -15,4 +15,4 @@
 ***
 * `/calias add g give @p`
 * gives the argument when `/g <argument>` is used
-* E.g. `/g diamond_sword{Enchantments:[{id:sharpness,lvl:10}]}` will give @p a sharpness 10 diamond sword.
+* E.g. `/g diamond_sword{Enchantments:[{id:sharpness,lvl:10}]}` will give `@p` a sharpness 10 diamond sword.
