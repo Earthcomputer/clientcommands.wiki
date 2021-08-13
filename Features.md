@@ -2,6 +2,8 @@ This page is about everything ClientCommands has to offer. Click on a command to
 
 ## Commands
 
+* [`/calias`](https://github.com/Earthcomputer/clientcommands/wiki/calias): command alias. E.g. `/calias add cow summon cow` will make `/cow` summon a cow
+* [`/careastats`](https://github.com/Earthcomputer/clientcommands/wiki/careastats): shows stats for specified area E.g. `/careastats <pos1> <pos2> [<predictates>]` will show how many blocks and entities are within the area, showing how many "predictates" blocks are in that area
 * [`/cbook`](https://github.com/Earthcomputer/clientcommands/wiki/cbook):
 * [`/ccalc`](https://github.com/Earthcomputer/clientcommands/wiki/ccalc): a calculator. E.g. `/ccalc 1 + (2 * 3)` will give you `7`.
 * [`/ccalcstack`](https://github.com/Earthcomputer/clientcommands/wiki/ccalcstack): an item stack calculator.
