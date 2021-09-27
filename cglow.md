@@ -9,7 +9,7 @@ Example of `/cglow area`:
 ## Usage
 
 ```sh
-/cglow entites <targets> [<seconds>] [<(color|colorcode)>]
+/cglow entities <targets> [<seconds>] [<(color|colorcode)>]
 /cglow area <from> <to> [<seconds>] [<(color|colorcode)>]
 /cglow block <block> [<seconds>] [<(color|colorcode)>]
 ```
