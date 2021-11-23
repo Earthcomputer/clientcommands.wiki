@@ -1,7 +1,10 @@
-Welcome to the clientcommands wiki!  
-Not much has been written yet, so feel free to add a new page or correct others.
+# clientcommands wiki
+
+Welcome to the clientcommands wiki!
+This wiki is still work in progress, so feel free to add/correct information or add a new page.
 
 ## Discord
+
 https://discord.gg/Jg7Bun7
 
 ## Table of Contents
@@ -13,5 +16,7 @@ https://discord.gg/Jg7Bun7
     * [Installation](https://github.com/Earthcomputer/clientcommands/wiki/usage#installation)
     * [Contributing](https://github.com/Earthcomputer/clientcommands/wiki/usage#contributing)
 * [**What is RNG**](https://github.com/Earthcomputer/clientcommands/wiki/rng)
-    * [RNG in Minecraft](https://github.com/Earthcomputer/clientcommands/wiki/rng#asdf)
+    * [RNG in General](https://github.com/Earthcomputer/clientcommands/wiki/rng#rng-in-general)
+    * [Entity RNG](https://github.com/Earthcomputer/clientcommands/wiki/rng#entity-rng)
+    * [Servers and RNG](https://github.com/Earthcomputer/clientcommands/wiki/rng#servers-and-rng)
 
