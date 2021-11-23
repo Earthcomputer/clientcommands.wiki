@@ -24,7 +24,8 @@ One can choose what ever enchantments he want's as long as they are possible to 
 ## Example
 
 _With all requirements_  
-1. With player rng cracked you cannot sprint, drop items, etc.
+1. Crack the player rng using `/ccrackrng`  
+&nbsp;&nbsp;&nbsp;&nbsp;With player rng cracked you must not sprint, drop items, etc.
 2. Open enchantment table and place item in slot
 3. Press "Add Info" in top right corner
 4. Exit and block off a bookshelf with torch (eg. leaving fourteen (14) bookshelves open to the enchantment table)
