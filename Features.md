@@ -4,7 +4,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 
 * [`/calias`](https://github.com/Earthcomputer/clientcommands/wiki/calias): creates an alias for a command.
 * [`/careastats`](https://github.com/Earthcomputer/clientcommands/wiki/careastats): shows stats for a specific area.
-* [`/cbook`](https://github.com/Earthcomputer/clientcommands/wiki/cbook): useful for stuff with chunk savestates(only enabled in 1.15 an below).
+* [`/cbook`](https://github.com/Earthcomputer/clientcommands/wiki/cbook): useful for stuff with chunk savestates (only enabled in 1.15 and below).
 * [`/ccalc`](https://github.com/Earthcomputer/clientcommands/wiki/ccalc): a calculator.
 * [`/ccalcstack`](https://github.com/Earthcomputer/clientcommands/wiki/ccalcstack): an item stack calculator.
 * [`/ccheatcrackrng`](https://github.com/Earthcomputer/clientcommands/wiki/ccheatcrackrng): cracks the player RNG seed in single player using the singleplayer server.
