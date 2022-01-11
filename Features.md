@@ -38,6 +38,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/ctask`](https://github.com/Earthcomputer/clientcommands/wiki/ctask): an in-game Task Manager for your scripts.
 * [`/ctemprule`](https://github.com/Earthcomputer/clientcommands/wiki/ctemprule): lets you activate specific features.
 * [`/ctime`](https://github.com/Earthcomputer/clientcommands/wiki/ctime): gets the world's current time.
+* [`/cusagetree`](https://github.com/Earthcomputer/clientcommands/wiki/cusagetree): display tree usage of other command
 * [`/cwiki`](https://github.com/Earthcomputer/clientcommands/wiki/cwiki): searches a term on the Minecraft Wiki.
 
 ## Scripting
