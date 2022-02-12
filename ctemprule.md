@@ -14,7 +14,7 @@ Lets you change the active features of client commands in your current session.
   * Read only
   * Contains the result of `/ccalc`
 * `chorusManipulation <bool>`
-  * Enables `/cchrous`
+  * Enables `/cchorus`
 * `maxChorusItemThrows <int>`
   * Sets how many items can be thrown during the chorusManiputlation
 * `enchCrackState`
