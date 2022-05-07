@@ -42,6 +42,6 @@ This page is about everything ClientCommands has to offer. Click on a command to
 
 ## Scripting
 
-TODO
+ClientCommands Scripting is deprecated for removal in 1.19. [JSMacros](https://github.com/wagyourtail/JSMacros) is the recommended replacement.
 
-for now see https://github.com/Earthcomputer/clientcommands-scripting/blob/master/docs/clientcommands.ts
+See https://github.com/Earthcomputer/clientcommands-scripting/blob/master/docs/clientcommands.ts if you are still interested in using scripting.
