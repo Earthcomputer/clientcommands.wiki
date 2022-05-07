@@ -21,7 +21,6 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/cghostblock`](https://github.com/Earthcomputer/clientcommands/wiki/cghostblock): sets or fills an area with client-side ghost blocks
 * [`/cgive`](https://github.com/Earthcomputer/clientcommands/wiki/cgive): gives yourself items if in Creative mode.
 * [`/cglow`](https://github.com/Earthcomputer/clientcommands/wiki/cglow): applies the glowing effect status to an entity client-side.
-* [`/chelp`](https://github.com/Earthcomputer/clientcommands/wiki/chelp): displays all commands (this list).
 * [`/chotbar`](https://github.com/Earthcomputer/clientcommands/wiki/chotbar): saves or restores your hotbar.
 * [`/ckit`](https://github.com/Earthcomputer/clientcommands/wiki/ckit): saves or restores inventory items.
 * [`/clook`](https://github.com/Earthcomputer/clientcommands/wiki/clook): sets your look direction.
