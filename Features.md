@@ -2,12 +2,12 @@ This page is about everything ClientCommands has to offer. Click on a command to
 
 ## Commands
 
-* [`/calias`](https://github.com/Earthcomputer/clientcommands/wiki/calias): creates an alias for a command.
+* [`/calias`](https://github.com/Earthcomputer/clientcommands/wiki/calias): creates an alias for a command. ([Deprecated Clientcommands Scripting for removal in 1.19](https://github.com/Earthcomputer/clientcommands/releases/tag/v2.6.5))
 * [`/careastats`](https://github.com/Earthcomputer/clientcommands/wiki/careastats): shows stats for a specific area.
 * [`/cbook`](https://github.com/Earthcomputer/clientcommands/wiki/cbook): useful for stuff with chunk savestates (only enabled in 1.15 and below).
 * [`/ccalc`](https://github.com/Earthcomputer/clientcommands/wiki/ccalc): a calculator.
 * [`/ccalcstack`](https://github.com/Earthcomputer/clientcommands/wiki/ccalcstack): an item stack calculator.
-* [`/ccheatcrackrng`](https://github.com/Earthcomputer/clientcommands/wiki/ccheatcrackrng): cracks the player RNG seed in single player using the singleplayer server.
+* [`/ccheatcrackrng`](https://github.com/Earthcomputer/clientcommands/wiki/ccheatcrackrng): cracks the player RNG seed in single player using the singleplayer server. (removed in [Version 2.6.5](https://github.com/Earthcomputer/clientcommands/releases/tag/v2.6.5))
 * [`/cchorus`](https://github.com/Earthcomputer/clientcommands/wiki/cchorus): manipulates the landing area of a chorus fruit.
 * [`/ccrackrng`](https://github.com/Earthcomputer/clientcommands/wiki/ccrackrng): cracks the player RNG seed.
 * [`/cenchant`](https://github.com/Earthcomputer/clientcommands/wiki/cenchant): manipulates the enchants you get from an enchanting table.
