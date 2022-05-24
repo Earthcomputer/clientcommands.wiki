@@ -2,7 +2,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 
 ## Commands
 
-* [`/calias`](https://github.com/Earthcomputer/clientcommands/wiki/calias): creates an alias for a command. ([Deprecated Clientcommands Scripting for removal in 1.19](https://github.com/Earthcomputer/clientcommands/releases/tag/v2.6.5))
+* [`/calias`](https://github.com/Earthcomputer/clientcommands/wiki/calias): creates an alias for a command.
 * [`/careastats`](https://github.com/Earthcomputer/clientcommands/wiki/careastats): shows stats for a specific area.
 * [`/cbook`](https://github.com/Earthcomputer/clientcommands/wiki/cbook): useful for stuff with chunk savestates (only enabled in 1.15 and below).
 * [`/ccalc`](https://github.com/Earthcomputer/clientcommands/wiki/ccalc): a calculator.
@@ -29,7 +29,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/cplaysound`](https://github.com/Earthcomputer/clientcommands/wiki/cplaysound): plays arbitrary sound events to the client.
 * [`/crelog`](https://github.com/Earthcomputer/clientcommands/wiki/crelog): automatically relogs.
 * [`/crender`](https://github.com/Earthcomputer/clientcommands/wiki/crender): changes which entities are rendered.
-* [`/cscript`](https://github.com/Earthcomputer/clientcommands/wiki/cscript): enables you to run your own scripts.
+* [`/cscript`](https://github.com/Earthcomputer/clientcommands/wiki/cscript): enables you to run your own scripts. ([Deprecated Clientcommands Scripting for removal in 1.19](https://github.com/Earthcomputer/clientcommands/releases/tag/v2.6.5))
 * [`/cshrug`](https://github.com/Earthcomputer/clientcommands/wiki/cshrug): writes `¯\_(ツ)_/¯` in chat.
 * [`/csignsearch`](https://github.com/Earthcomputer/clientcommands/wiki/csignsearch): searches for signs with specified text.
 * [`/cstopsound`](https://github.com/Earthcomputer/clientcommands/wiki/cstopsound): stops arbitrary sound events to the client.
