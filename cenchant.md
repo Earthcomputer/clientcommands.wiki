@@ -1,6 +1,6 @@
 # `/cenchant`
 
-The `/cenchant` command let's you manipulate the what enchantments you gain from enchanting in the enchantment table.  
+The `/cenchant` command let's you manipulate what enchantments you get from enchanting in the enchantment table.  
 One can choose what ever enchantments he want's as long as they are possible to get from the enchantment table.  
 
 ## Requirements
