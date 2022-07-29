@@ -5,4 +5,6 @@
     * [Installation](https://github.com/Earthcomputer/clientcommands/wiki/usage#installation)
     * [Contributing](https://github.com/Earthcomputer/clientcommands/wiki/usage#contributing)
 * [**What is RNG**](https://github.com/Earthcomputer/clientcommands/wiki/rng)
-    * [RNG in Minecraft](https://github.com/Earthcomputer/clientcommands/wiki/rng#asdf)
+    * [RNG in General](https://github.com/Earthcomputer/clientcommands/wiki/rng#rng-in-general)
+    * [Entity RNG](https://github.com/Earthcomputer/clientcommands/wiki/rng#entity-rng)
+    * [Servers and RNG](https://github.com/Earthcomputer/clientcommands/wiki/rng#servers-and-rng)
