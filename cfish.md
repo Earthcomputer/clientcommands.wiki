@@ -7,7 +7,7 @@
 * Fishing rod (doesn't need enchantments)
 * A big enough area with water (5x5x2 with the fishing bobber in the center)
   * 2 blocks horizontally in each direction from the bobber and 1 block vertically up or down
-* Lilly Pad
+* Lily Pad
   * For the fishing bobber to rest below
 * Stable ping, meaning it doesn't fluctuate too much. (recommended to be under 90ms but higher may work)
 * The `tempRule` `fishingManipulation` is set to either `manual` or `afk`
