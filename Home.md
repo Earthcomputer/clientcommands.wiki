@@ -1,11 +1,11 @@
 # clientcommands wiki
 
-Welcome to the clientcommands wiki!
+Welcome to the clientcommands wiki!  
 This wiki is still work in progress, so feel free to add/correct information or add a new page.
 
 ## Discord
 
-https://discord.gg/Jg7Bun7
+Join our Discord community for discussions and support: https://discord.gg/Jg7Bun7
 
 ## Table of Contents
 
