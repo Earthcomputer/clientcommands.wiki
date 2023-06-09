@@ -2,6 +2,8 @@
 
 `/cfish` lets you manipulate the loot you get from fishing.
 
+**Note:** Fishing manipulation was patched in Minecraft 1.20. This command will be unavailable unless playing on an older server version through [ViaFabricPlus](https://modrinth.com/mod/viafabricplus).
+
 ## Requirements
 
 * Fishing rod (doesn't need enchantments)
