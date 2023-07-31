@@ -17,7 +17,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/cfov`](https://github.com/Earthcomputer/clientcommands/wiki/cfov): manipulates your FOV.
 * [`/cgamma`](https://github.com/Earthcomputer/clientcommands/wiki/cgamma): sets your gamma.
 * [`/cgetdata`](https://github.com/Earthcomputer/clientcommands/wiki/cgetdata): reads the NBT data of block entities or entities.
-* [`/cghostblock`](https://github.com/Earthcomputer/clientcommands/wiki/cghostblock): sets or fills an area with client-side ghost blocks
+* [`/cghostblock`](https://github.com/Earthcomputer/clientcommands/wiki/cghostblock): sets or fills an area with client-side ghost blocks.
 * [`/cgive`](https://github.com/Earthcomputer/clientcommands/wiki/cgive): gives yourself items if in Creative mode.
 * [`/cglow`](https://github.com/Earthcomputer/clientcommands/wiki/cglow): applies the glowing effect status to an entity client-side.
 * [`/chotbar`](https://github.com/Earthcomputer/clientcommands/wiki/chotbar): saves or restores your hotbar.
@@ -27,6 +27,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/cnote`](https://github.com/Earthcomputer/clientcommands/wiki/cnote): helps you take notes.
 * [`/cpermissionlevel`](https://github.com/Earthcomputer/clientcommands/wiki/cpermissionlevel): gets the player's current permission level.
 * [`/cplaysound`](https://github.com/Earthcomputer/clientcommands/wiki/cplaysound): plays arbitrary sound events to the client.
+* [`/cpos`](https://github.com/Earthcomputer/clientcommands/wiki/cpos): converts coordinates between dimensions.
 * [`/crelog`](https://github.com/Earthcomputer/clientcommands/wiki/crelog): automatically relogs.
 * [`/crender`](https://github.com/Earthcomputer/clientcommands/wiki/crender): changes which entities are rendered.
 * [`/cscript`](https://github.com/Earthcomputer/clientcommands/wiki/cscript): enables you to run your own scripts. ([Deprecated Clientcommands Scripting for removal in 1.19](https://github.com/Earthcomputer/clientcommands/releases/tag/v2.6.5))
@@ -36,7 +37,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/ctask`](https://github.com/Earthcomputer/clientcommands/wiki/ctask): an in-game Task Manager for your scripts.
 * [`/ctemprule`](https://github.com/Earthcomputer/clientcommands/wiki/ctemprule): lets you activate specific features.
 * [`/ctime`](https://github.com/Earthcomputer/clientcommands/wiki/ctime): gets the world's current time.
-* [`/cusagetree`](https://github.com/Earthcomputer/clientcommands/wiki/cusagetree): display tree usage of other command
+* [`/cusagetree`](https://github.com/Earthcomputer/clientcommands/wiki/cusagetree): display tree usage of other command.
 * [`/cwiki`](https://github.com/Earthcomputer/clientcommands/wiki/cwiki): searches a term on the Minecraft Wiki.
 
 ## Scripting
