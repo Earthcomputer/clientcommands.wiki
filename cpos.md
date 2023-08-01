@@ -16,7 +16,7 @@ If _____ is unspecified...
 
 &nbsp;&nbsp;&nbsp;&nbsp;`<coordinates in source_dimension>`: acts as if `~ ~ ~` was inputted
 
-&nbsp;&nbsp;&nbsp;&nbsp;`<source/target_dimension>`: by default the Nether; if the other is the Nether, then the Overworld
+&nbsp;&nbsp;&nbsp;&nbsp;`<source/target_dimension>`: by default the Nether; if the other is specified to be the Nether, then the Overworld. If neither are inputted, then `<source_dimension>` is the dimension the player is currently in, and `<target_dimension>` is the Nether.
 
 It is possible for no arguments to be specified (as they are _all_ optional, being surrounded by `[]`).
 
