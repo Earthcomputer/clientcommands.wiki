@@ -11,7 +11,7 @@ One can choose whatever enchantment(s) they want as long as they are possible to
 * Enchantment table with fifteen (15) bookcases
 * Lapis Lazuli
 * XP levels (plus dummy item XP level)
-* The [`tempRule`](https://github.com/Earthcomputer/clientcommands/wiki/ctemprule) `enchantingPrediction` is set to `true`
+* The [`config`](https://github.com/Earthcomputer/clientcommands/wiki/cconfig) `enchantingPrediction` is set to `true`
 * A cracked player rng
 * Server RNG-Manipulation works on ([more information](https://github.com/Earthcomputer/clientcommands/wiki/RNG#servers-and-rng))
 
