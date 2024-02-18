@@ -1,0 +1,1 @@
+`/ctemprule` has been replaced by [`/cconfig`](https://github.com/Earthcomputer/clientcommands/wiki/cconfig)
