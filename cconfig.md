@@ -1,15 +1,15 @@
-# `/ctemprule`
+# `/cconfig`
 
 Lets you change the active features of client commands in your current session.
 
 ## Usage
 
 ```sh
-/ctemprule (get|reset|set) <tempRule> <value>
-/ctemprule list
+/cconfig clientcommands (get|reset|set) <optionName> <value>
+/cconfig clientcommands list
 ```
 
-## The tempRules
+## The config options
 * `calcAnswer`
   * Read only
   * Contains the result of `/ccalc`
