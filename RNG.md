@@ -23,7 +23,7 @@ But as long as the server you are playing on isn't in the servers listed below, 
 - [Paper](https://papermc.io)
   - RNG manipulation doesn't work because of [this patch](https://github.com/PaperMC/Paper/blob/36f0c1b3cc1037f50dc2abe0f2319eab0c4be4b7/patches/server/0078-Use-a-Shared-Random-for-Entities.patch)
 
-However, if you are using Purpur, you can enable manipulation by enabling [shared-random](https://purpurmc.org/docs/purpur/configuration/#shared-random).
+However, if you are using Purpur, you can enable manipulation by setting [shared-random](https://purpurmc.org/docs/purpur/configuration/#shared-random) to false.
 
 ### What is my server brand?
 
