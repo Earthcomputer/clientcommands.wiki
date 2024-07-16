@@ -23,6 +23,8 @@ But as long as the server you are playing on isn't in the servers listed below, 
 - [Paper](https://papermc.io)
   - RNG manipulation doesn't work because of [this patch](https://github.com/PaperMC/Paper/blob/36f0c1b3cc1037f50dc2abe0f2319eab0c4be4b7/patches/server/0078-Use-a-Shared-Random-for-Entities.patch)
 
+However, if you are using Purpur, you can enable manipulation by enabling [shared-random](https://purpurmc.org/docs/purpur/configuration/#shared-random).
+
 ### What is my server brand?
 
 Press `f3` to open the [debug screen](https://minecraft.fandom.com/wiki/File:DebugScreen.png). In the third row on the left, your server brand should appear. By default, in single player, it should say `integrated server`.
