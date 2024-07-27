@@ -14,7 +14,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/cfind`](https://github.com/Earthcomputer/clientcommands/wiki/cfind): finds entities.
 * [`/cfindblock`](https://github.com/Earthcomputer/clientcommands/wiki/cfindblock): finds blocks.
 * [`/cfinditem`](https://github.com/Earthcomputer/clientcommands/wiki/cfinditem): finds items in nearby containers.
-* [`/cfish`](https://github.com/Earthcomputer/clientcommands/wiki/cfish): manipulates the what you get from fishing.
+* [`/cfish`](https://github.com/Earthcomputer/clientcommands/wiki/cfish): manipulates what you get from fishing.
 * [`/cfov`](https://github.com/Earthcomputer/clientcommands/wiki/cfov): manipulates your FOV.
 * [`/cgamma`](https://github.com/Earthcomputer/clientcommands/wiki/cgamma): sets your gamma.
 * [`/cgetdata`](https://github.com/Earthcomputer/clientcommands/wiki/cgetdata): reads the NBT data of block entities or entities.
