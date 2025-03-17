@@ -30,6 +30,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/ckit`](https://github.com/Earthcomputer/clientcommands/wiki/ckit): saves or restores inventory items.
 * [`/clisten`](https://github.com/Earthcomputer/clientcommands/wiki/clisten): allows you to monitor and inspect network packets.
 * [`/clook`](https://github.com/Earthcomputer/clientcommands/wiki/clook): sets your look direction.
+* [`/cminesweeper`](https://github.com/Earthcomputer/clientcommands/wiki/clook): lets you play minesweeper game.
 * [`/cmote`](https://github.com/Earthcomputer/clientcommands/wiki/cmote): writes an text emote in chat.
 * [`/cnote`](https://github.com/Earthcomputer/clientcommands/wiki/cnote): helps you take notes.
 * [`/cparticle`](https://github.com/Earthcomputer/clientcommands/wiki/cparticle): lets you display particle effects in the world.
@@ -45,10 +46,22 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/cshrug`](https://github.com/Earthcomputer/clientcommands/wiki/cshrug): writes `¯\_(ツ)_/¯` in chat.
 * [`/csignsearch`](https://github.com/Earthcomputer/clientcommands/wiki/csignsearch): searches for signs with specified text.
 * [`/csnake`](https://github.com/Earthcomputer/clientcommands/wiki/csnake): lets you play the snake game.
+* [`/csnap`](https://github.com/Earthcomputer/clientcommands/wiki/csnap): teleport you to a position within one block distance.
+* [`/cstartup`](https://github.com/Earthcomputer/clientcommands/wiki/cstartup): automatically executes commands when the game starts.
 * [`/cstopsound`](https://github.com/Earthcomputer/clientcommands/wiki/cstopsound): stops arbitrary sound events to the client.
 * [`/ctask`](https://github.com/Earthcomputer/clientcommands/wiki/ctask): an in-game Task Manager for your scripts.
+* [`/ctellraw`](https://github.com/Earthcomputer/clientcommands/wiki/ctellraw): displays a formatted text message in the player's chat.
+* [`/ctictactoe`](https://github.com/Earthcomputer/clientcommands/wiki/ctictactoe): lets you play a 2 player tic-tac-toe game.
 * [`/ctime`](https://github.com/Earthcomputer/clientcommands/wiki/ctime): gets the world's current time.
+* [`/ctitle`](https://github.com/Earthcomputer/clientcommands/wiki/ctitle): displays on-screen texts like title and action bar.
+* [`/ctooltip`](https://github.com/Earthcomputer/clientcommands/wiki/ctooltip): displays the tooltip information of an item.
+* [`/ctp`](https://github.com/Earthcomputer/clientcommands/wiki/ctp): instantly teleport to another player in spectator mode.
+* [`/ctranslate`](https://github.com/Earthcomputer/clientcommands/wiki/ctranslate): translates text between languages using google translate.
 * [`/cusagetree`](https://github.com/Earthcomputer/clientcommands/wiki/cusagetree): display tree usage of other command.
+* [`/cuuid`](https://github.com/Earthcomputer/clientcommands/wiki/cuuid): displays the UUID of a player or entity in chat.
+* [`/cvar`](https://github.com/Earthcomputer/clientcommands/wiki/cvar): lets you create client-side variables that dynamically replaces text.
+* [`/cwaypoint`](https://github.com/Earthcomputer/clientcommands/wiki/cwaypoint): create and visualize waypoints in the world.
+* [`/cweather`](https://github.com/Earthcomputer/clientcommands/wiki/cweather): client-side weather control.
 * [`/cwiki`](https://github.com/Earthcomputer/clientcommands/wiki/cwiki): searches a term on the Minecraft Wiki.
 
 ## Scripting
