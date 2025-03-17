@@ -61,6 +61,7 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/cuuid`](https://github.com/Earthcomputer/clientcommands/wiki/cuuid): displays the UUID of a player or entity in chat.
 * [`/cvar`](https://github.com/Earthcomputer/clientcommands/wiki/cvar): lets you create client-side variables that dynamically replaces text.
 * [`/cwaypoint`](https://github.com/Earthcomputer/clientcommands/wiki/cwaypoint): create and visualize waypoints in the world.
+* [`/cwe`](https://github.com/Earthcomputer/clientcommands/wiki/cwe): sends encrypted private messages to other players.
 * [`/cweather`](https://github.com/Earthcomputer/clientcommands/wiki/cweather): client-side weather control.
 * [`/cwiki`](https://github.com/Earthcomputer/clientcommands/wiki/cwiki): searches a term on the Minecraft Wiki.
 
