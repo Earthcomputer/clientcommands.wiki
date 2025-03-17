@@ -8,8 +8,9 @@ This page is about everything ClientCommands has to offer. Click on a command to
 * [`/ccalc`](https://github.com/Earthcomputer/clientcommands/wiki/ccalc): a calculator.
 * [`/ccalcstack`](https://github.com/Earthcomputer/clientcommands/wiki/ccalcstack): an item stack calculator.
 * [`/cchorus`](https://github.com/Earthcomputer/clientcommands/wiki/cchorus): manipulates the landing area of a chorus fruit.
-* [`/ccrackrng`](https://github.com/Earthcomputer/clientcommands/wiki/ccrackrng): cracks the player RNG seed.
 * [`/cconfig`](https://github.com/Earthcomputer/clientcommands/wiki/cconfig): lets you activate specific features.
+* [`/cconnectfour`](https://github.com/Earthcomputer/clientcommands/wiki/cconnectfour): lets you play a 2 player connect four game.
+* [`/ccrackrng`](https://github.com/Earthcomputer/clientcommands/wiki/ccrackrng): cracks the player RNG seed.
 * [`/cenchant`](https://github.com/Earthcomputer/clientcommands/wiki/cenchant): manipulates the enchants you get from an enchanting table.
 * [`/cfind`](https://github.com/Earthcomputer/clientcommands/wiki/cfind): finds entities.
 * [`/cfindblock`](https://github.com/Earthcomputer/clientcommands/wiki/cfindblock): finds blocks.
