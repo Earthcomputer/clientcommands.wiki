@@ -10,6 +10,10 @@ Using this command, you can write text emotes in chat.
 
 ## All emotes
 
+* "yay" &rightarrow; `╲(｡◕‿◕｡)╱`
+
+* "nice" &rightarrow; `(๑˃̵ᴗ˂̵)و nice!`
+
 * "cry" &rightarrow; `(╥_╥)`
     * "bawling" &rightarrow; `༼ ╥╥ ෴ ╥╥ ༽` 
     * "blubbering" &rightarrow; `༼☯﹏☯༽`
@@ -36,18 +40,20 @@ Using this command, you can write text emotes in chat.
 * "bear" &rightarrow; `ʕ•ᴥ•ʔ`
     * "left" &rightarrow; `ʕ·ᴥ·　ʔ`
     * "right" &rightarrow; `ʕ　·ᴥ·ʔ`
-* "fighting" &rightarrow; `ʕง•ᴥ•ʔง`
+    * "fighting" &rightarrow; `ʕง•ᴥ•ʔง`
     * "nice" &rightarrow; `ʕง ˃ᴥ˂ʔو nice!`
     * "star" &rightarrow; `ʕ•̀ω•́ʔ✧`
     * "cry" &rightarrow; `ʕ>⌓<｡ʔ`
     * "interested" &rightarrow; `ʕ◉ᴥ◉ʔ`
     * "oh" &rightarrow; `ʕ • ₒ • ʔ`
-    * "OH" &rightarrow; `ʕ • O • ʔ`
+        * "OH" &rightarrow; `ʕ • O • ʔ`
     * "bearception" &rightarrow; `ʕ•ᴥ•ʔ ʕ·ᴥ·　ʔ ʕ　·ᴥ·ʔ ʕง•ᴥ•ʔง`
+        * "secret"
+            * "fu" &rightarrow; `╭∩╮ʕ•ᴥ•ʔ╭∩╮`
 
 * "lenny" &rightarrow; `( ͡° ͜ʖ ͡°)`
     * "stash" &rightarrow; `( ͡°╭͜ʖ╮͡° )`
-    * "bigger" &rightarrow; `( ͡ʘ╭͜ʖ╮͡ʘ)`
+        * "bigger" &rightarrow; `( ͡ʘ╭͜ʖ╮͡ʘ)`
     * "peepin" &rightarrow; `┴┬┴┤( ͡° ͜ʖ├┬┴┬`
     * "flip" &rightarrow; `(ノ͡° ͜ʖ ͡°)ノ︵┻┻`
 
@@ -58,4 +64,4 @@ Using this command, you can write text emotes in chat.
     * "gwah" &rightarrow; `⊹⋛⋋( ՞ਊ ՞)⋌⋚⊹`
     * "noesknows" &rightarrow; `꒡ꆚ꒡`
     * "aye_aye_captin" &rightarrow; `(￣-￣)ゞ`
-    * "bird_salute" &rightarrow; `（’◇’）ゞ`
+        * "bird_salute" &rightarrow; `（’◇’）ゞ`
