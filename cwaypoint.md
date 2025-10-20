@@ -5,12 +5,12 @@ The `/cwaypoint` command lets you manage your waypoints.
 ## Usage
 
 ```sh
-/cwaypoint add <name> <pos> [dimension] [color]
+/cwaypoint add <name> <pos> [<dimension>] [<color>]
 /cwaypoint rename <name> <newname>
-/cwaypoint edit <name> <pos> [dimension]
+/cwaypoint edit <name> <pos> [<dimension>]
 /cwaypoint setcolor <color>
 /cwaypoint (remove|hide|show|get) <name>
-/cwaypoint list [current]
+/cwaypoint list [<current>]
 ```
 
 - `name` is the name of the waypoint
