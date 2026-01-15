@@ -4,3 +4,5 @@
 [**What is RNG**](https://github.com/Earthcomputer/clientcommands/wiki/rng)  |
 [![YT Favicon](https://www.youtube.com/img/favicon.ico)**Earthcomputer**](https://www.youtube.com/c/Earthcomputer) 
 okay, it is fine
+
+i am admin???
