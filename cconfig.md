@@ -39,3 +39,6 @@ Lets you change the active features of client commands in your current session.
   * Warns you before your tools break
   * A speced down version of `infiniteTools`
   * Needs a cracked player seed
+* `autoprefix <string>`
+  * Autoprefixes the specified string in every message
+  * Supports autoprefixing any command like `/tmsg` or `/msg <user>`
