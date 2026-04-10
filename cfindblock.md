@@ -1,1 +1,1 @@
-/cfindblock <block name>
+/cfindblock \<block name>
