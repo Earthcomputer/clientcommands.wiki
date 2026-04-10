@@ -1,1 +1,1 @@
-Onlylose love penises
+calculates how many stacks a number of blocks will make so /ccalcstack 100 shows 1 stack and 36 blocks
