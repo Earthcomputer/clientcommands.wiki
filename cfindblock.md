@@ -1,1 +1,1 @@
-hello
+/cfindblock <block name>
